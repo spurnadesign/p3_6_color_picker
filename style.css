@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: ClashDisplay-Regular;
+    src: url("../font/ClashDisplay-Regular.otf");
+}
+body{
+    background-color: bisque;
+}
+.container{
+    font-family: ClashDisplay-Regular;
+    display: flex;
+}
+#ui{
+    width: 20vw;
+    height: 100vh;
+
+}
+#h1{
+    font-size: 3em;
+}
+#label{
+    font-size: 2em;
+}
+.components{
+    padding: 1em;
+   background-color: aqua;
+    display: flex;
+   justify-content: space-between;
+}
+
+#canvasWrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    height: 100vh;
+    background-color: blueviolet;
+}
